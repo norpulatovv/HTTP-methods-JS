@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP Methods</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-slate-100">
+    <div class="w-[970px] bg-white shadow-xl mx-auto mt-[35px]">
+        <form id="postBtn" class="flex items-center gap-[20px] ml-[100px]" action="">
+            <input id="firstName"
+                class="w-[200px] h-[45px] bg-[#FFFFFF] rounded-lg shadow-xl mt-[36px] text-[#000000] text-[12px] font-semibold pl-[18px]"
+                placeholder="Name" type="text">
+            <input id="NumberInp"
+                class="w-[200px] h-[45px] bg-[#FFFFFF] rounded-lg shadow-xl mt-[36px] text-[#000000] text-[12px] font-semibold pl-[18px]"
+                placeholder="Number" type="text">
+            <button type="submit"
+                class="bg-[#423CF2] w-[113px] h-[45px] rounded-lg text-white mt-[36px] text-[16px] font-normal shadow-xl">Add
+                Contact</button>
+        </form>
+        <div id="parent">
+        </div>
+
+        <div id="modal" class="modal">
+            <input class="bg-black text-white border-white border-2 rounded-[15px] w-[180px] pl-[15px] h-[40px]"  id="updateName" type="text">
+            <input class="bg-black text-white border-white border-2 rounded-[15px] w-[180px] pl-[15px] h-[40px]"  id="updatePrice" type="number">
+            <button class="bg-black border-2 border-white text-white w-[80px] h-[50px] rounded-[15px]" id="updateButton">Update</button>
+            <button class="bg-black border-2 border-white text-white w-[80px] h-[50px] rounded-[15px]" id="Cancel">Cancel</button>
+        </div>
+
+        <script src="./script.js"></script>
+</body>
+
+</html>
